@@ -1167,20 +1167,8 @@
     ],
     "bgm": [
       {
-        "label": "Xyndrasis Wakes",
-        "id": "xyndrasis-wakes.mp3"
-      },
-      {
         "label": "Blind Terror",
         "id": "bgm-blind-terror.mp3"
-      },
-      {
-        "label": "Proof In Suffering",
-        "id": "proof-in-suffering.mp3"
-      },
-      {
-        "label": "Ritual Of Dominance",
-        "id": "ritual-of-dominance.mp3"
       },
       {
         "label": "Xovina's Wish",
@@ -1197,58 +1185,66 @@
       {
         "label": "Fireball Lightning Repeat",
         "id": "fireball-lightning-repeat-bgm.mp3"
+      },
+      {
+        "label": "Engarde Or Die",
+        "id": "bgm-engarde-or-die.mp3"
+      },
+      {
+        "label": "Highlands Battle",
+        "id": "highlands-battle-bgm.mp3"
       }
     ],
     "cards": [
-      {
-        "label": "Void Crawler Swarm",
-        "id": "Void Crawler Swarm"
-      },
       {
         "label": "Yi'tha",
         "id": "Yi'tha"
       },
       {
-        "label": "Void Zombie",
-        "id": "Void Zombie"
+        "label": "Gilded Rose Footman",
+        "id": "Gilded Rose Footman"
       },
       {
-        "label": "Animated Armor",
-        "id": "Animated Armor"
+        "label": "Orc Spearman",
+        "id": "Orc Spearman"
       },
       {
-        "label": "Purple Slime",
-        "id": "Purple Slime"
+        "label": "Cultist Devotee",
+        "id": "Cultist Devotee"
       },
       {
-        "label": "Arcane Guardian",
-        "id": "Arcane Guardian"
+        "label": "Orc Guardian",
+        "id": "Orc Guardian"
       },
       {
-        "label": "Oathkeeper Nyzassa",
-        "id": "Oathkeeper Nyzassa"
-      },
-      {
-        "label": "Skeleton Guard",
-        "id": "Skeleton Guard"
-      },
-      {
-        "label": "Brown Maggots",
-        "id": "Brown Maggots"
+        "label": "Xugan (Quartermaster)",
+        "id": "Xugan (Quartermaster)"
       }
     ],
     "docs": [
       {
-        "label": "Xyndrasis",
-        "id": "xyndrasis.md"
+        "label": "Location - Stormhaven",
+        "id": "stormhaven.md"
+      },
+      {
+        "label": "Burning Hand Cult Notes",
+        "id": "docs-burning-hand-cult-notes.md"
       },
       {
         "label": "Session Plan",
         "id": "events.md"
       },
       {
-        "label": "Dm Cheatsheet",
-        "id": "dm-cheatsheet.md"
+        "label": "Stormhaven Revolt Notes",
+        "id": "stormhaven-revolt-notes.md"
+      },
+      {
+        "label": "World Building - Drakonis",
+        "id": "campaign-overview.md"
+      },
+      {
+        "label": "Characters",
+        "id": "characters.md"
       }
     ],
     "images": [
@@ -1293,93 +1289,70 @@
         "id": "portrait-xovina-child-form.jpg"
       },
       {
-        "label": "Shadow Labs",
-        "id": "location-shadow-labs.jpg"
-      },
-      {
-        "label": "Ritual Chamber",
-        "id": "location-ritual-chamber.jpg"
-      },
-      {
-        "label": "Geomancy Tunnel",
-        "id": "location-geomancy-tunnel.jpg"
-      },
-      {
-        "label": "Viewing Chamber, Corrupted",
-        "id": "location-viewing-chamber,-corrupted.jpg"
-      },
-      {
         "label": "Nyzassa",
         "id": "portrait-elara.jpg"
       },
       {
-        "label": "Ritual Chamber Animated",
-        "id": "location-ritual-chamber-animated.webp"
-      },
-      {
-        "label": "Keroc at Night",
-        "id": "location-keroc-at-night.jpg"
-      },
-      {
-        "label": "Xyndrasis Survives",
-        "id": "location-xyndrasis-survives.jpg"
-      },
-      {
         "label": "Infinite Ocean",
         "id": "location-infinite-ocean.jpg"
+      },
+      {
+        "label": "Location Ruins Random 3",
+        "id": "location-ruins-random-3.jpg"
+      },
+      {
+        "label": "Location Stormhaven",
+        "id": "location-stormhaven.jpg"
+      },
+      {
+        "label": "Location Burnt Stormhaven",
+        "id": "map-stormhaven-ch3.jpg"
+      },
+      {
+        "label": "Map Updated Uruzad",
+        "id": "map-uruzad-ch3.jpg"
+      },
+      {
+        "label": "Location Bazarr",
+        "id": "location-bazaar.jpg"
+      },
+      {
+        "label": "Location Archives",
+        "id": "location-archives.jpg"
+      },
+      {
+        "label": "Rat's Nest",
+        "id": "location-rats-nest.jpg"
+      },
+      {
+        "label": "location-misty-shore",
+        "id": "location-location-misty-shore.png"
       }
     ],
     "rules": []
   },
   "sessionData": {
     "images": {
-      "background": "location-viewing-chamber,-corrupted.jpg",
+      "background": "location-bazaar.jpg",
       "left": "",
-      "right": "",
+      "right": "portrait-bulo.jpg",
       "cover": true
     },
     "combat": {
       "list": [
         {
-          "name": "Grom",
-          "initiative": 0,
-          "hp": 40,
-          "notes": "PER 9",
-          "consumables": [],
-          "isPC": true,
-          "maxHp": 40
-        },
-        {
-          "name": "Typha",
-          "initiative": 0,
-          "hp": 35,
-          "notes": "PER 7",
-          "consumables": [],
-          "isPC": true,
-          "maxHp": 35
-        },
-        {
           "name": "Lemmy",
-          "initiative": 0,
+          "initiative": "27",
           "hp": 32,
+          "maxHp": 32,
           "notes": "PER 8",
           "consumables": [],
-          "isPC": true,
-          "maxHp": 32
-        },
-        {
-          "name": "Hatherien",
-          "initiative": 0,
-          "hp": 39,
-          "notes": "PER 7",
-          "consumables": [],
-          "isPC": true,
-          "maxHp": 39
+          "isPC": true
         },
         {
           "name": "Yi'tha",
-          "initiative": 0,
-          "hp": 39,
+          "initiative": "27",
+          "hp": "34",
           "maxHp": 39,
           "notes": "",
           "consumables": [
@@ -1394,6 +1367,33 @@
             "long sword"
           ],
           "isPC": true
+        },
+        {
+          "name": "Baekhun",
+          "initiative": "25",
+          "hp": 35,
+          "maxHp": 35,
+          "notes": "PER 7",
+          "consumables": [],
+          "isPC": true
+        },
+        {
+          "name": "Typha",
+          "initiative": "17",
+          "hp": 35,
+          "maxHp": 35,
+          "notes": "PER 7",
+          "consumables": [],
+          "isPC": true
+        },
+        {
+          "name": "Grom",
+          "initiative": "14",
+          "hp": 40,
+          "maxHp": 40,
+          "notes": "PER 9",
+          "consumables": [],
+          "isPC": true
         }
       ],
       "active": 0,
@@ -1401,12 +1401,32 @@
     },
     "openDocs": [
       {
-        "label": "Xyndrasis",
-        "id": "xyndrasis.md"
-      },
-      {
         "label": "Session Plan",
         "id": "events.md"
+      },
+      {
+        "label": "World Building - Drakonis",
+        "id": "campaign-overview.md"
+      },
+      {
+        "label": "Characters",
+        "id": "characters.md"
+      },
+      {
+        "label": "Location - Stormhaven",
+        "id": "stormhaven.md"
+      },
+      {
+        "label": "Stormhaven Revolt Notes",
+        "id": "stormhaven-revolt-notes.md"
+      },
+      {
+        "label": "Burning Hand Cult Notes",
+        "id": "docs-burning-hand-cult-notes.md"
+      },
+      {
+        "label": "Session History",
+        "id": "session-history.md"
       },
       {
         "label": "Dm Cheatsheet",
@@ -1415,8 +1435,16 @@
     ],
     "openCards": [
       {
-        "label": "Purple Slime",
-        "id": "Purple Slime"
+        "label": "Gilded Rose Footman",
+        "id": "Gilded Rose Footman"
+      },
+      {
+        "label": "Yi'tha",
+        "id": "Yi'tha"
+      },
+      {
+        "label": "Dockhand",
+        "id": "Dockhand"
       }
     ],
     "openRules": []
